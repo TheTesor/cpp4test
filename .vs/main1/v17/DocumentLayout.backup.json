@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DNS\\Desktop\\15.11\\main1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD15E3-58AD-4C39-BDDE-B1B4ABCEC01F}|main1\\main1.vcxproj|C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\main1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{43BD15E3-58AD-4C39-BDDE-B1B4ABCEC01F}|main1\\main1.vcxproj|solutionrelative:main1\\main1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD15E3-58AD-4C39-BDDE-B1B4ABCEC01F}|main1\\main1.vcxproj|C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Man.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{43BD15E3-58AD-4C39-BDDE-B1B4ABCEC01F}|main1\\main1.vcxproj|solutionrelative:main1\\Man.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD15E3-58AD-4C39-BDDE-B1B4ABCEC01F}|main1\\main1.vcxproj|C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Man.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{43BD15E3-58AD-4C39-BDDE-B1B4ABCEC01F}|main1\\main1.vcxproj|solutionrelative:main1\\Man.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD15E3-58AD-4C39-BDDE-B1B4ABCEC01F}|main1\\main1.vcxproj|C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Student.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{43BD15E3-58AD-4C39-BDDE-B1B4ABCEC01F}|main1\\main1.vcxproj|solutionrelative:main1\\Student.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43BD15E3-58AD-4C39-BDDE-B1B4ABCEC01F}|main1\\main1.vcxproj|C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Student.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{43BD15E3-58AD-4C39-BDDE-B1B4ABCEC01F}|main1\\main1.vcxproj|solutionrelative:main1\\Student.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\include\\regex||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "regex",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\include\\regex",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\include\\regex",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\include\\regex",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\include\\regex",
+              "ViewState": "AgIAAOkOAAAAAAAAAAAnwPcOAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-11-15T11:14:25.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Man.h",
+              "DocumentMoniker": "C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Man.h",
+              "RelativeDocumentMoniker": "main1\\Man.h",
+              "ToolTip": "C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Man.h",
+              "RelativeToolTip": "main1\\Man.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-07T22:37:16.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cpp",
+              "DocumentMoniker": "C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Student.cpp",
+              "RelativeDocumentMoniker": "main1\\Student.cpp",
+              "ToolTip": "C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Student.cpp",
+              "RelativeToolTip": "main1\\Student.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-07T21:53:40.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.h",
+              "DocumentMoniker": "C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Student.h",
+              "RelativeDocumentMoniker": "main1\\Student.h",
+              "ToolTip": "C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Student.h",
+              "RelativeToolTip": "main1\\Student.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-10-17T20:50:24.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main1.cpp",
+              "DocumentMoniker": "C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\main1.cpp",
+              "RelativeDocumentMoniker": "main1\\main1.cpp",
+              "ToolTip": "C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\main1.cpp",
+              "RelativeToolTip": "main1\\main1.cpp",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-17T20:49:07.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Man.cpp",
+              "DocumentMoniker": "C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Man.cpp",
+              "RelativeDocumentMoniker": "main1\\Man.cpp",
+              "ToolTip": "C:\\Users\\DNS\\Desktop\\15.11\\main1\\main1\\Man.cpp",
+              "RelativeToolTip": "main1\\Man.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-07T22:36:36.609Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

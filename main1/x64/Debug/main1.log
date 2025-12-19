@@ -1,0 +1,12 @@
+﻿  main1.cpp
+  Man.cpp
+  Student.cpp
+  Создание кода...
+Man.obj : error LNK2005: "public: __cdecl Man::Man(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,int,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,double)" (??0Man@@QEAA@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@H0N@Z) уже определен в main1.obj
+Man.obj : error LNK2005: "public: void __cdecl Man::displayInfo(void)const " (?displayInfo@Man@@QEBAXXZ) уже определен в main1.obj
+Man.obj : error LNK2005: "public: void __cdecl Man::setAge(int)" (?setAge@Man@@QEAAXH@Z) уже определен в main1.obj
+Man.obj : error LNK2005: "public: void __cdecl Man::setGender(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?setGender@Man@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z) уже определен в main1.obj
+Man.obj : error LNK2005: "public: void __cdecl Man::setName(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?setName@Man@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z) уже определен в main1.obj
+Man.obj : error LNK2005: "public: void __cdecl Man::setWeight(double)" (?setWeight@Man@@QEAAXN@Z) уже определен в main1.obj
+MSVCRTD.lib(exe_main.obj) : error LNK2019: ссылка на неразрешенный внешний символ main в функции "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ).
+E:\RABOTA FEDORIN\LAB-4\новее 16\15.11\main1\x64\Debug\main1.exe : fatal error LNK1120: неразрешенных внешних элементов: 1
